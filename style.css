@@ -1,0 +1,165 @@
+    *{
+        margin:0px;
+        padding: 0px;
+        box-sizing: border-box;
+    }
+    .heading,.itemstitle{
+        display: flex;
+        justify-content: space-between;
+        gap: 10px;
+        padding: 10px;
+    }
+    .heading{
+        box-shadow: 0px 4px 6px -2px rgba(0,0,0,0.4);
+        position: fixed;
+        width: 100%;
+        align-items: center;
+        background-color: white;
+    }
+    .Imageburger{
+        background-image: url("https://www.w3schools.com/w3images/hamburger.jpg");
+        height: 100vh;
+        display: flex;
+        background-position: center center;
+        background-repeat: no-repeat;
+        background-size: cover;
+        align-items: flex-end;
+        justify-content: flex-start;
+    }
+    .Imageburger>p{
+        color: rgba(85, 85, 85, 1);
+        font-size: 30px;
+        padding: 20px;
+        align-items: end;
+    }
+    .about,.menu,.contact{
+        padding: 100px;
+        width: 90%;
+        margin: 30px auto;
+    }
+    .about{
+        display: grid;
+        grid-template-columns: 45% 55%;
+        gap:100px;
+        align-items: center;
+    }
+    .gourmet>p{
+        font-size: 20px;
+        margin-left: 20px;
+    }
+    .itemstitle>p{
+        cursor: pointer;
+        font-size: 20px;
+        margin-right: 20px;
+    }
+    .aboutimg{
+        width:100%;
+        height:100%;
+        object-fit:cover;
+    }
+    .abouttxt{
+        margin: 40px;
+        justify-content: center;
+        font-size: 22px;
+        align-items: center;
+    }
+    .abouttxt>h2{
+        margin-top: 20px;
+        margin-bottom: 20px;
+        text-align: center;
+    }
+    .trad{
+        margin-top: 20px;
+        margin-bottom: 20px;
+        justify-content: center;
+        text-align: center;
+    }
+    .cater{
+        margin-top: 20px;
+        margin-bottom: 20px;
+        justify-content: center;
+    }
+    .cater>span{
+        background-color: lightgray;
+    }
+    .last{
+        color:gray;
+        justify-content: center ;
+    }
+    hr{
+        width: 80%;
+        color: lightgray;
+        margin: 40px auto;
+        margin-top: 40px;
+        margin-bottom: 100px;
+    }
+    .foot{
+        padding: 40px;
+        width: 100%;
+        background-color: lightgray;
+        text-align: center;
+    }
+    .menu{
+        display: grid;
+        grid-template-columns: 1.2fr 1fr;
+        gap:30px;
+        
+    }
+    .menutxt{
+        align-items: center;
+        justify-content: center;
+        margin-top: 80px;
+        padding: 30px;
+        margin-bottom: 50px;
+    }
+    .menutxt>h2{
+        font-size: 30px;
+        text-align: center;
+        margin-top: 30px;
+        margin-bottom: 30px;
+    }
+    .top-text{
+        font-size: 22px;
+        margin-top: 3px;
+        margin-bottom: 3px;
+    }
+    .bottom-text{
+        color:gray;
+        margin-bottom: 40px;
+    }
+    .contact>h2{
+        font-size: 30px;
+        margin-bottom: 50px;
+    }
+    .contact>p{
+        margin-bottom: 20px;
+    }
+    .location{
+        color:#4B708D;
+        font-size: 17px;
+    }
+    input{
+        width: 100%;
+        height: 60px;
+        width:90%;
+        border: 0px;
+    }
+    .inputs
+    {
+        margin: 0px;
+        padding: 0px;
+        width: 90%;
+        color: gray;
+        margin-bottom: 20px;
+    }
+    button{
+        border: 0px;
+        cursor: pointer;
+        width: 200px;
+        height: 50px;
+    }
+    .itemstitle >p>a{
+        text-decoration: none;   /* Removes underline */
+        color: black;            /* Makes text black */
+
+    }
